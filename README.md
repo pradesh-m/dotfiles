@@ -1,6 +1,6 @@
 # Dotfiles
 
-Config for Neovim, Ghostty and fish. [GNU Stow](https://www.gnu.org/software/stow/)
+Config for Neovim, Ghostty, zsh and fish. [GNU Stow](https://www.gnu.org/software/stow/)
 links the files in `shared/` into your home folder.
 
 ## Setup (macOS)
@@ -28,7 +28,14 @@ links the files in `shared/` into your home folder.
    stow -n -v shared         # dry run: shows what would be linked
    stow shared
    ```
-6. Run `nvim`. Plugins install on the first start. Restart it once they finish,
+6. Load the shell aliases (such as `vim` for `nvim`) from your own `~/.zshrc`:
+
+   ```sh
+   echo 'source ~/.config/zsh/aliases.zsh' >> ~/.zshrc
+   ```
+
+   `~/.zshrc` itself is not in this repo, so private settings can stay there.
+7. Open a new terminal and run `nvim`. Plugins install on the first start. Restart it once they finish,
    then run `:checkhealth`.
 
 ## Layout
@@ -37,6 +44,7 @@ links the files in `shared/` into your home folder.
 Brewfile                   tools to install
 docs/neovim-guide.md       how to use this Neovim setup
 shared/.config/fish/       fish shell
+shared/.config/zsh/        zsh aliases
 shared/.config/ghostty/    Ghostty terminal
 shared/.config/nvim/
   init.lua                 loads everything below
