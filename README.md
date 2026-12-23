@@ -1,6 +1,6 @@
 # Dotfiles
 
-Config for Neovim, WezTerm and fish. [GNU Stow](https://www.gnu.org/software/stow/)
+Config for Neovim, Ghostty and fish. [GNU Stow](https://www.gnu.org/software/stow/)
 links the files in `shared/` into your home folder.
 
 ## Setup (macOS)
@@ -19,7 +19,7 @@ links the files in `shared/` into your home folder.
 
    TypeScript must stay on version 6: the JavaScript language server does not
    support version 7 yet.
-4. Move any existing `~/.config/nvim`, `~/.config/wezterm`, `~/.wezterm.lua` or
+4. Move any existing `~/.config/nvim`, `~/.config/ghostty` or
    `~/.config/fish/config.fish` out of the way.
 5. Link the config:
 
@@ -37,7 +37,7 @@ links the files in `shared/` into your home folder.
 Brewfile                   tools to install
 docs/neovim-guide.md       how to use this Neovim setup
 shared/.config/fish/       fish shell
-shared/.config/wezterm/    WezTerm terminal
+shared/.config/ghostty/    Ghostty terminal
 shared/.config/nvim/
   init.lua                 loads everything below
   lua/config/              options, keymaps, autocommands, plugin manager

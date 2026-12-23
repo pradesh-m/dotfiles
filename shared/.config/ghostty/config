@@ -1,0 +1,6 @@
+font-family = MesloLGS Nerd Font Mono
+font-size = 19
+theme = Everforest Dark Hard
+# The theme's own background is darker than Neovim's Everforest hard.
+# This matches them, so there is no odd-colored border around Neovim.
+background = 272e33

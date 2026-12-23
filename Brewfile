@@ -14,5 +14,5 @@ brew "lua-language-server"
 # ts_ls (JavaScript) is installed with npm instead. Homebrew's package uses
 # TypeScript 7, which ts_ls does not support yet. See README.md.
 
-cask "wezterm"
+cask "ghostty"
 cask "font-meslo-lg-nerd-font"
